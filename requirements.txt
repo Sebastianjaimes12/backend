@@ -1,0 +1,5 @@
+Flask==3.0.0
+flask-cors==4.0.0
+selenium==4.15.2
+openpyxl==3.1.2
+Pillow==10.1.0
